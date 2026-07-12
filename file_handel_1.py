@@ -52,20 +52,66 @@ else:
 """
 
 #One example for thr file handling unsing the class and objects
+from contextlib import contextmanager
 
-class open_file():
-    def __init__(self, filename, mode):
-        self.filename = filename
-        self.mode = mode
+#class open_file():         # without using the contextmanager decorator 
+#    def __init__(self, filename, mode):
+#        self.filename = filename
+#        self.mode = mode
+#
+#    def __enter__(self):
+#        self.file = open(self.filename, self.mode)
+#        return self.file
+#
+#    def __exit__(self, exc_type, exc_val, exc_tb):
+#        self.file.close()
 
-    def __enter__(self):
-        self.file = open(self.filename, self.mode)
-        return self.file
+@contextmanager         #using the contextmanager decorater
+def open_file(file, mode):
+    try:
+        f = open(file, mode)
+        yield f
+    finally:
+        f.close()
 
-    def __exit__(self, exc_type, exc_val, exc_tb):
-        self.file.close()
 
 with open_file("name.txt", "w") as f:
     f.write("testing")
 
 print(f.closed)
+
+"""
+#we can also use the OS library also to do htis task 
+
+import os
+
+cwd = os.getcwd()        #this will give the current working directory
+os.chdir('name of the directory 1')        #this will change the current working directory to the given path
+print(os.listdir())        #this will list all the files in the current working directory
+os.chdir(cwd)        #this will change the current working directory to the given path
+
+cwd = os.getcwd()        
+os.chdir('name of the directory 2')        #this will change the current working directory to the given path   
+print(os.listdir())        
+os.chdir(cwd)  
+
+"""
+"""
+# The other methid of the same work above using the contextmanager decorator
+
+@contextmanager
+def change_dir(destination):
+    try:
+        cwd = os.getcwd()
+        os.chdir(destination)
+        yield
+    finally:
+        os.chdir(cwd)
+
+with change_dir('name of the directory 1'):
+    print(os.listdir())
+
+with change_dir('name of the directory 2'): 
+    print(os.listdir())
+    
+""" 
