@@ -1,0 +1,24 @@
+{
+    "states":[
+        {
+            "name": "Alabama",
+            "abbreviation": "AL",
+            "area_code": ["205", "251", "256", "334", "938"]
+        },
+        {
+            "name": "Alaska",
+            "abbreviation": "AK",
+            "area_code": ["205"]
+        },
+        {
+            "name": "Arizona",
+            "abbreviation": "AZ",
+            "area_code": ["480", "520", "602", "623", "928"]
+        },
+        {
+            "name": "Aekansas",
+            "abbreviation": "AR",
+            "area_code": ["479", "501", "870"]
+        }
+    ]
+}
