@@ -1,0 +1,21 @@
+log_id,timestamp,honeypot_node,attacker_ip,country,target_port,protocol,bytes_transferred,threat_score,attack_type,status
+LOG-1001,2026-07-14 08:12:03,Node-Alpha,185.220.101.5,Germany,22,SSH,1240,8.5,Brute Force,Blocked
+LOG-1002,2026-07-14 08:14:22,Node-Beta,45.132.22.110,Netherlands,80,HTTP,4500,4.2,Vulnerability Scan,Monitored
+LOG-1003,2026-07-14 08:15:01,Node-Alpha,185.220.101.5,Germany,22,SSH,980,8.5,Brute Force,Blocked
+LOG-1004,2026-07-14 08:18:45,Node-Gamma,103.241.12.89,India,443,HTTPS,15200,2.1,Anomaly Detection,Allowed
+LOG-1005,2026-07-14 08:21:11,Node-Beta,190.12.88.4,Brazil,3306,MySQL,310,9.8,SQL Injection,Blocked
+LOG-1006,2026-07-14 08:22:30,Node-Alpha,185.220.101.5,Germany,22,SSH,0,9.0,Credentials Stuffing,Blocked
+LOG-1007,2026-07-14 08:25:12,Node-Gamma,82.102.23.14,Russia,23,Telnet,850,7.6,IoT Botnet Probe,Isolated
+LOG-1008,2026-07-14 08:29:04,Node-Alpha,210.56.99.143,China,80,HTTP,3420,5.0,Directory Traversal,Monitored
+LOG-1009,2026-07-14 08:31:55,Node-Beta,190.12.88.4,Brazil,3306,MySQL,450,9.8,SQL Injection,Blocked
+LOG-1010,2026-07-14 08:35:00,Node-Gamma,103.241.12.92,India,443,HTTPS,1840,1.2,Routine Keep-Alive,Allowed
+LOG-1011,2026-07-14 08:38:19,Node-Delta,14.139.45.2,India,8080,HTTP-Alt,5400,6.4,XSS Attempt,Monitored
+LOG-1012,2026-07-14 08:40:02,Node-Alpha,185.220.101.5,Germany,22,SSH,110,8.5,Brute Force,Blocked
+LOG-1013,2026-07-14 08:42:15,Node-Delta,198.51.100.72,United States,443,HTTPS,25600,3.5,Port Scan,Allowed
+LOG-1014,2026-07-14 08:45:50,Node-Beta,109.201.154.12,Ukraine,23,Telnet,120,8.2,Mirai Botnet Scan,Isolated
+LOG-1015,2026-07-14 08:48:33,Node-Gamma,103.241.12.89,India,80,HTTP,9800,2.0,Routine Keep-Alive,Allowed
+LOG-1016,2026-07-14 08:50:11,Node-Delta,14.139.45.2,India,8080,HTTP-Alt,12000,7.0,SQL Injection,Blocked
+LOG-1017,2026-07-14 08:52:00,Node-Beta,45.132.22.110,Netherlands,80,HTTP,3120,4.2,Vulnerability Scan,Monitored
+LOG-1018,2026-07-14 08:55:18,Node-Alpha,185.220.101.5,Germany,22,SSH,0,9.5,DDoS Attempt,Blocked
+LOG-1019,2026-07-14 08:57:42,Node-Gamma,198.51.100.99,United States,443,HTTPS,41200,1.0,Routine Keep-Alive,Allowed
+LOG-1020,2026-07-14 08:59:01,Node-Beta,82.102.23.14,Russia,23,Telnet,920,7.6,IoT Botnet Probe,Isolated
