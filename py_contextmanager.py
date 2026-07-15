@@ -36,3 +36,39 @@
 #with open("test.txt", 'r') as f:        # it will open the file and read the data and close the file autometicly 
 #    print(f.read())
 
+# one practicle example using the socket module 
+
+#import socket
+
+#class ServerSccket:
+#
+#    def __init__(self, host, port):
+#        self.host = host
+#        self.port =port
+#
+#    def __enter__(self):
+#        self.server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+#        self.server.bind((self.host, self.port))
+#        self.server.listen()
+#        return self.server
+#
+#    def __exit__(self, exc_type, exc_val, exc_tb):
+#        self.server.close()
+#
+#with ServerSccket("localhost", 9999) as server:
+#    server.accept()
+
+# Other way to do the same thing 
+
+from contextlib import contextmanager
+
+@contextmanager
+def server_socket(host, port):
+    s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    s.bind((host, port))
+    s.listen()
+    yield s
+    s.close()
+
+with server_socket("localhost", 9999) as server:
+    client, addr = server.accept()
