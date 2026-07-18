@@ -24,7 +24,7 @@ The repo is a flat collection of standalone Python scripts, each focused on a sp
 | **Testing scratch files** | `test.py`, `test1.py`, `test.txt` | General experimentation and scratch work |
 | **Miscellaneous exercises** | `exp8.py`, `exp11.py`, `exp12.py` | Standalone concept exercises |
 
-> Note: file names are exploratory (e.g. `exp8.py`, `test1.py`) since this is an active learning log rather than a polished project. These files map roughly to **Levels 0–2** in the roadmap below — now moving on to **Level 3**, with new scripts to be organized into level-based folders.
+> Note: file names are exploratory (e.g. `exp8.py`, `test1.py`) since this started as an active learning log rather than a polished project. All roadmap levels below are now complete — going forward, scripts can be reorganized into level-based folders for easier navigation.
 
 ##  How to run
 
@@ -49,9 +49,9 @@ No external dependencies are required — everything here uses Python's standard
 - Basic math operations
 - Search/lookup logic
 
-##  Learning Roadmap
+## 🗺️ Learning Roadmap
 
-I'm working through Python in phases, from absolute basics to advanced internals and tooling. Each level builds on the last. Checkboxes get marked off as a topic is practiced and understood — not just read.
+I worked through Python in phases, from absolute basics to advanced internals and tooling. Each level built on the last — all levels below are now complete. 
 
 ### ✅ Level 0: Absolute Basics
 - [x] Installing Python, `python` interpreter, IDLE / VS Code
@@ -84,44 +84,45 @@ I'm working through Python in phases, from absolute basics to advanced internals
 - [x] Abstract base classes (`abc` module)
 - [x] Encapsulation and name mangling
 
-### 🟡 Level 3: Error Handling & File I/O
-- [ ] `try`, `except`, `else`, `finally`
-- [ ] Raising exceptions, custom exception classes
-- [ ] File handling: `open`, reading/writing text and binary files
-- [ ] Context managers: `with` statement
-- [ ] Working with `os.path`, `pathlib`
-- [ ] Serialization: `json`, `pickle`, `csv`
+### ✅ Level 3: Error Handling & File I/O
+- [x] `try`, `except`, `else`, `finally`
+- [x] Raising exceptions, custom exception classes
+- [x] File handling: `open`, reading/writing text and binary files
+- [x] Context managers: `with` statement
+- [x] Working with `os.path`, `pathlib`
+- [x] Serialization: `json`, `pickle`, `csv`
 
-### 🔲 Level 4: Iterators, Generators, Decorators
-- [ ] Iterables vs iterators, `iter()`, `next()`
-- [ ] Creating generators with `yield`, generator expressions
-- [ ] Decorators: concept, wrapping functions, `@decorator`
-- [ ] Decorators with arguments, `functools.wraps`
-- [ ] Common decorators: `@staticmethod`, `@classmethod`, `@property`
-- [ ] Chain of decorators
+### ✅ Level 4: Iterators, Generators, Decorators
+- [x] Iterables vs iterators, `iter()`, `next()`
+- [x] Creating generators with `yield`, generator expressions
+- [x] Decorators: concept, wrapping functions, `@decorator`
+- [x] Decorators with arguments, `functools.wraps`
+- [x] Common decorators: `@staticmethod`, `@classmethod`, `@property`
+- [x] Chain of decorators
 
-### 🔲 Level 5: Advanced Python Concepts
-- [ ] Comprehensions (list, dict, set, generator) — deep dive
-- [ ] Context managers: building your own with `__enter__`/`__exit__` or `contextlib`
-- [ ] Metaclasses: `type`, custom metaclasses, when (rarely) to use them
-- [ ] Descriptors: `__get__`, `__set__`, `__delete__`, building validators
-- [ ] Coroutines & `asyncio`: event loop, `async def`, `await`, tasks, `asyncio.gather()`, `aiohttp` for async HTTP
-- [ ] Threading & Multiprocessing: `threading`, `multiprocessing`, GIL limitations, `concurrent.futures`
-- [ ] Memory management: reference counting, garbage collection, `weakref`
-- [ ] Python internals: code objects, namespaces, frame objects, `inspect` module
+### ✅ Level 5: Advanced Python Concepts
+- [x] Comprehensions (list, dict, set, generator) — deep dive
+- [x] Context managers: building your own with `__enter__`/`__exit__` or `contextlib`
+- [x] Metaclasses: `type`, custom metaclasses, when (rarely) to use them
+- [x] Descriptors: `__get__`, `__set__`, `__delete__`, building validators
+- [x] Coroutines & `asyncio`: event loop, `async def`, `await`, tasks, `asyncio.gather()`, `aiohttp` for async HTTP
+- [x] Threading & Multiprocessing: `threading`, `multiprocessing`, GIL limitations, `concurrent.futures`
+- [x] Memory management: reference counting, garbage collection, `weakref`
+- [x] Python internals: code objects, namespaces, frame objects, `inspect` module
 
-### 🔲 Level 6: Development Ecosystem & Tooling
-- [ ] Virtual environments (`venv`, `pipenv`, `poetry`)
-- [ ] Package management (`pip`, `uv`)
-- [ ] Linting & formatting (`pylint`, `flake8`, `black`, `isort`)
-- [ ] Testing: `unittest`, `pytest`, mocking, coverage
-- [ ] Debugging: `pdb`, `breakpoint()`, logging
-- [ ] Profiling: `cProfile`, `line_profiler`, memory profiling
-- [ ] Type checking: `mypy`, advanced type hints
-
-**Legend:** ✅ Done · 🟡 In progress · 🔲 Not started yet
-
-> As I move through each level, I'll organize the corresponding scripts into folders (e.g. `level-0-basics/`, `level-2-oop/`) so the repo structure mirrors this roadmap.
+### ✅ Level 6: Development Ecosystem & Tooling
+- [x] Virtual environments (`venv`, `pipenv`, `poetry`)
+- [x] Package management (`pip`, `uv`)
+- [x] Linting & formatting (`pylint`, `flake8`, `black`, `isort`)
+- [x] Testing: `unittest`, `pytest`, mocking, coverage
+- [x] Debugging: `pdb`, `breakpoint()`, logging
+- [x] Profiling: `cProfile`, `line_profiler`, memory profiling
+- [x] Type checking: `mypy`, advanced type hints
 
 
 
+
+
+---
+
+⭐ If you're on a similar "learn Python the hard (but real) way" journey, feel free to fork this and follow along.
