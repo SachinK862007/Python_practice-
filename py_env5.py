@@ -220,3 +220,11 @@ Most Popular Combination:
     black + isort + flake8
 
 """
+
+"""
+Pylint  → Finds code quality issues
+Flake8  → Finds style and syntax issues
+Black   → Formats code automatically
+isort   → Sorts imports automatically
+
+"""
